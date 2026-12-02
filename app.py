@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import streamlit as st
-st.set_option("client.toolbar_mode","viewer")
+st.set_option("client.toolbarMode","viewer")
 
 from config import load_config, validate_config
 from database import DatabaseClient, DatabaseError, DocumentRecord
