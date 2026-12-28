@@ -4,12 +4,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import datetime
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from supabase import Client, create_client
 
 from config import AppConfig, load_config
-from text_splitter import TextChunk
+
+if TYPE_CHECKING:
+    from text_splitter import TextChunk
 
 
 class DatabaseError(RuntimeError):

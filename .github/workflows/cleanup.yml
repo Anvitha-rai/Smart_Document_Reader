@@ -19,7 +19,7 @@ jobs:
           python-version: "3.10"
 
       - name: Install minimal dependencies
-        run: pip install supabase python-dotenv
+        run: pip install supabase python-dotenv pypdf
 
       - name: Run 24-hour expiration cleanup
         env:
